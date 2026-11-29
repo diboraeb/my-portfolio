@@ -78,25 +78,30 @@ h1, h2, h3 {
 }
 
 .btn {
+    display: inline-block;
     background-color: #1f5fa8;
     color: white;
     font-family: inherit;
     font-size: 1rem;
-    border: none;
+    font-weight: 600;
+    padding: 12px 24px;
+    border: 2px solid #1f5fa8;
+    border-radius: 8px;
     cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #f5a623;
+    border-color: #f5a623;
+    color: #22313f;
 }
 
 .btn-secondary {
     background-color: #5a6b7d;
+    border-color: #5a6b7d;
 }
 
-.card {
-    background-color: white;
-}
-
-#contact {
-    background-color: #e8eef6;
-}
 /*Descendent selector*/
 nav a {
     font-weight: 600;
@@ -162,7 +167,7 @@ h2::after {
 
 /* Style the first letter of paragraphs */
 section p::first-letter {
-    font-size: 1.3em;
+    font-size: 1.1em;
     font-weight: bold;
     color: #1F5FA8;
 }

@@ -143,3 +143,32 @@ a[target="_blank"] {
     color: #1F5FA8;
     font-weight: bold;
 }
+
+/* Add a decorative line before section headings */
+h2::before {
+    content: "✦ ";
+    color: #F5A623;
+}
+
+/* Add a decorative line after section headings */
+h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: #F5A623;
+    margin: 8px auto;
+}
+
+/* Style the first letter of paragraphs */
+section p::first-letter {
+    font-size: 1.3em;
+    font-weight: bold;
+    color: #1F5FA8;
+}
+
+/* Highlight selected text */
+::selection {
+    background-color: #F5A623;
+    color: #22313F;
+}

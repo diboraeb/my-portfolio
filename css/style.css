@@ -28,7 +28,7 @@ header {
             rgba(31, 95, 168, 0.88),
             rgba(34, 49, 63, 0.88)
         ),
-        url("../images/pattern.png");
+        url("../images/pattern3.jpg");
 
     background-repeat: no-repeat, repeat;
     background-size: cover, auto;
@@ -188,8 +188,8 @@ button, .btn {
 
 button:hover,
 .btn:hover {
-    background-color: #f5a623;
-    border-color: #f5a623;
+    background-color: #102288;
+    border-color: #102288;
     color: #22313f;
 }
 
@@ -217,6 +217,12 @@ button:focus-visible,
     box-shadow: 0 4px 12px rgba(34, 49, 63, 0.08);
     transition: transform 0.3s ease,
                 box-shadow 0.3s ease;
+}
+.card img {
+opacity: 0.85;
+}
+.card:hover img {
+opacity: 1;
 }
 .card:hover, article:hover {
     transform: translateY(-4px);

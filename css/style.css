@@ -19,6 +19,15 @@ html {
 * {
     box-sizing: border-box;
 }
+header {
+    background-image: url("../images/pattern.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 3rem 1rem;
+    text-align: center;
+}
+
 
 body {
     background-color: #f4f6f9;

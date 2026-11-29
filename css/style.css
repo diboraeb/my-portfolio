@@ -19,13 +19,43 @@ html {
 * {
     box-sizing: border-box;
 }
+
+/* Header with gradient and background pattern */
 header {
-    background-image: url("../images/pattern.png");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+    background-image:
+        linear-gradient(
+            135deg,
+            rgba(31, 95, 168, 0.88),
+            rgba(34, 49, 63, 0.88)
+        ),
+        url("../images/pattern.png");
+
+    background-repeat: no-repeat, repeat;
+    background-size: cover, auto;
+    background-position: center, top left;
+
+    color: white;
     padding: 3rem 1rem;
     text-align: center;
+}
+
+header h1 {
+color: white;
+}
+header .tagline {
+color: rgba(255, 255, 255, 0.85);
+}
+header nav a:link,
+header nav a:visited {
+color: white;
+border-color: rgba(255, 255, 255, 0.6);
+}
+header nav a:hover {
+background-color: rgba(255, 255, 255, 0.15);
+}
+header .btn {
+background-color: hsl(37, 91%, 55%);
+color: #22313f;
 }
 
 
@@ -282,12 +312,16 @@ input[type="text"] {
 }
 
 /*contact section*/
-#contact {
-    background-color: white;
-    padding: 1.5rem;
-    border-radius: 10px;
-    border: 1px solid #DCE3EA;
+
+    #contact {
+background-image: linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255,
+0.88)),
+url(../images/contact-bg.jpg);
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
 }
+
 #contact label {
     display: block;
     margin-bottom: 6px;

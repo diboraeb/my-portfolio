@@ -213,3 +213,25 @@ button:focus-visible {
     outline: 3px solid #22313F;
     outline-offset: 3px;
 }
+
+article {
+    background-color: white;
+    border: 1px solid #DCE3EA;
+    border-left: 5px solid #1F5FA8;
+    border-radius: 10px;
+    padding: 24px;
+    margin: 20px 0;
+    box-shadow: 0 4px 12px rgba(34, 49, 63, 0.08);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+article:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(34, 49, 63, 0.15);
+}
+
+article h2,
+article h3 {
+    color: #1F5FA8;
+}

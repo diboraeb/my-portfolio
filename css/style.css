@@ -20,47 +20,6 @@ html {
     box-sizing: border-box;
 }
 
-/* Section spacing */
-section {
-    margin: 30px 0;
-    padding: 25px;
-    border: 1px solid #dce3ea;
-    border-radius: 10px;
-}
-
-/* Main content spacing */
-main {
-    max-width: 1100px;
-    margin: 0 auto;
-    padding: 20px;
-}
-
-nav a {
-    display: inline-block;
-    padding: 10px 16px;
-    margin: 5px;
-    border-radius: 6px;
-    transition: background-color 0.3s ease;
-}
-
-nav a:hover {
-    background-color: #1f5fa8;
-    color: white;
-}
-
-/* Project card layout */
-.card {
-    display: inline-block;
-    vertical-align: top;
-    width: 65%;
-    margin: 2%;
-    padding: 20px;
-    background-color: white;
-    border: 1px solid #dce3ea;
-    border-radius: 10px;
-    box-shadow: 0 4px 12px rgba(34, 49, 63, 0.08);
-}
-
 body {
     background-color: #f4f6f9;
     color: #22313f;
@@ -90,13 +49,8 @@ h3 {
     font-size: 1.2rem;
 }
 
-mark {
-    background-color: rgba(245, 166, 35, 0.35);
-}
-
-a {
-    color: #1f5fa8;
-    text-decoration: none;
+p {
+    margin-bottom: 1rem;
 }
 
 blockquote {
@@ -107,120 +61,52 @@ blockquote {
 code, pre {
     font-family: 'Courier New', monospace;
 }
-/* ---------- Headings ---------- */
 
-h1, h2, h3 {
-    line-height: 1.2;
-    font-weight: 600;
-}
-/* ---------- Components ---------- */
-
-.tagline {
-    text-align: center;
-    font-size: 1.2rem;
-    color: #5a6b7d;
-    letter-spacing: 1px;
+mark {
+    background-color: rgba(245, 166, 35, 0.35);
 }
 
-.btn {
-    display: inline-block;
-    background-color: #1f5fa8;
-    color: white;
-    font-family: inherit;
-    font-size: 1rem;
-    font-weight: 600;
-    padding: 12px 24px;
-    border: 2px solid #1f5fa8;
-    border-radius: 8px;
-    cursor: pointer;
-    transition: all 0.3s ease;
+/* Section spacing */
+/* Main content spacing */
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+section,
+aside {
+    margin: 2rem 0;
+    padding: 1.5rem;
+    border: 1px solid #dce3ea;
+    border-radius: 10px;
+    margin: 2rem 0;
+}
+aside {
+border-left: 6px solid hsl(37, 91%, 55%);
 }
 
-.btn:hover {
-    background-color: #f5a623;
-    border-color: #f5a623;
-    color: #22313f;
-}
-
-.btn-secondary {
-    background-color: #5a6b7d;
-    border-color: #5a6b7d;
-}
-
-/*Descendent selector*/
+/* Navigation */
 nav a {
+    display: inline-block;
+    padding: 10px 16px;
+    margin: 5px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
     font-weight: 600;
     text-transform: uppercase;
     font-size:0.9rem;
 }
 
-/*Child selector*/
-.card > p {
-    color:#5a6b7d;
+nav a:hover {
+    background-color: #1f5fa8;
+    color: white;
 }
 
-/*Adjacent sibling selector*/
-h2 + p {
-    font-size:1.1rem;
-}
+/*Links and Link states*/
 
-/*General sibling selector*/
-legend ~ label {
-    font-weight: 600;
-}
-
-/* Select all email input fields */
-input[type="email"] {
-    border: 2px solid #1F5FA8;
-    padding: 10px;
-    border-radius: 6px;
-}
-
-/* Select all text input fields */
-input[type="text"] {
-    border: 2px solid #22313F;
-    padding: 10px;
-    border-radius: 6px;
-}
-
-/* Select all required fields */
-[required] {
-    background-color: #FFF9EB;
-}
-
-/* Select links that open in a new tab */
-a[target="_blank"] {
-    color: #1F5FA8;
-    font-weight: bold;
-}
-
-/* Add a decorative line before section headings */
-h2::before {
-    content: "✦ ";
-    color: #F5A623;
-}
-
-/* Add a decorative line after section headings */
-h2::after {
-    content: "";
-    display: block;
-    width: 60px;
-    height: 3px;
-    background-color: #F5A623;
-    margin: 8px auto;
-}
-
-/* Style the first letter of paragraphs */
-section p::first-letter {
-    font-size: 1.1em;
-    font-weight: bold;
-    color: #1F5FA8;
-}
-
-/* Highlight selected text */
-::selection {
-    background-color: #F5A623;
-    color: #22313F;
+a {
+    color: #1f5fa8;
+    text-decoration: none;
 }
 
 a:link {
@@ -240,66 +126,157 @@ a:active {
     color: #22313F;
 }
 
-button {
-    background-color: #1F5FA8;
+/* Select links that open in a new tab */
+a[target="_blank"] {
+    color: #1F5FA8;
+    font-weight: bold;
+}
+
+/*buttons*/
+button, .btn {
+    display: inline-block;
+    background-color: #1f5fa8;
     color: white;
-    border: 2px solid #1F5FA8;
-    padding: 12px 24px;
-    border-radius: 8px;
     font-family: inherit;
     font-size: 1rem;
-    font-weight: bold;
+    font-weight: 600;
+    padding: 12px 24px;
+    border: 2px solid #1f5fa8;
+    border-radius: 8px;
     cursor: pointer;
     transition: all 0.3s ease;
 }
 
-button:hover {
-    background-color: #F5A623;
-    border-color: #F5A623;
-    color: #22313F;
+button:hover,
+.btn:hover {
+    background-color: #f5a623;
+    border-color: #f5a623;
+    color: #22313f;
 }
 
-button:focus-visible {
-    outline: 3px solid #22313F;
+.btn-secondary {
+    background-color: #5a6b7d;
+    border-color: #5a6b7d;
+}
+
+button:focus-visible,
+.btn:focus-visible {
+    outline: 3px solid #22313f;
     outline-offset: 3px;
 }
 
-article {
+/*cards and articles*/
+.card, article {
+    display: inline-block;
+    vertical-align: top;
+    width: 65%;
     background-color: white;
-    border: 1px solid #DCE3EA;
-    border-left: 5px solid #1F5FA8;
+    border: 1px solid #dce3ea;
     border-radius: 10px;
     padding: 24px;
-    margin: 20px 0;
+    margin: 2% 0;
     box-shadow: 0 4px 12px rgba(34, 49, 63, 0.08);
     transition: transform 0.3s ease,
                 box-shadow 0.3s ease;
 }
-
-article:hover {
+.card:hover, article:hover {
     transform: translateY(-4px);
     box-shadow: 0 8px 18px rgba(34, 49, 63, 0.15);
 }
-
-article h2,
-article h3 {
-    color: #1F5FA8;
+.card > p {
+    color:#5a6b7d;
+}
+article h2, article h3 {
+    color: #1f5fa8;
+}
+/*images and media*/
+.card img, .card video {
+    display: block;
+    max-width: 100%;
+    height: auto;
 }
 
+iframe {
+display: block;
+max-width: 100%;
+}
+/*tables*/
+table {
+border-collapse: collapse; /* one line between cells, like cellspacing=&quot;0&quot; */
+margin: 1rem 0;
+background-color: white;
+}
+th,
+td {
+border: 1px solid #c5d0de;
+padding: 0.5rem 0.75rem; 
+}
+caption {
+font-weight: 600;
+padding: 0.5rem;
+}
+
+/*lists*/
+ul ul {
+list-style-type: square; 
+}
+/*forms and inputs*/
+fieldset {
+margin: 0 0 1rem;
+padding: 1rem;
+border: 2px solid #d5dde8;
+}
+
+label {
+    font-weight: 600;
+}
+
+label [for^="lvl"] {
+    display: inline-block;
+width: 7rem;
+}
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+padding: 0.4rem;
+font-family: inherit;
+border: 1px solid #b8c5d1;
+border-radius: 6px;
+}
+/* Select all email input fields */
+input[type="email"] {
+    border: 2px solid #1F5FA8;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+/* Select all text input fields */
+input[type="text"] {
+    border: 2px solid #22313F;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+/* Select all required fields */
+[required] {
+    background-color: #FFF9EB;
+}
+/*contact section*/
 #contact {
     background-color: white;
     padding: 25px;
     border-radius: 10px;
     border: 1px solid #DCE3EA;
 }
-
 #contact label {
     display: block;
     margin-bottom: 6px;
     font-weight: bold;
     color: #22313F;
 }
-
 #contact input,
 #contact textarea {
     width: 100%;
@@ -320,4 +297,85 @@ article h3 {
     min-height: 130px;
     resize: vertical;
 }
+/*descendant selector*/
+nav a {
+   font-weight: 600;
+}
+/*child selector*/
+.card > p {
+    color:#5a6b7d;
+}
+/*Adjacent sibling selector*/
+h2 + p {
+    font-size:1.1rem;
+}
+/*general sibling selector*/
+legend ~ label {
+    font-weight: 600;
+}
+
+/*pseudo-elements*/
+/* Add a decorative line before section headings */
+h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: #F5A623;
+    margin: 8px auto;
+}
+/* First letter of About paragraphs */
+#about p::first-letter {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #1f5fa8;
+}
+
+/* Selected text */
+::selection {
+    background-color: #f5a623;
+    color: #22313f;
+}
+
+/* ==========================================
+   14. OTHER COMPONENTS
+   ========================================== */
+
+.tagline {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #5a6b7d;
+    letter-spacing: 1px;
+}
+
+/* ==========================================
+   15. RESPONSIVE DESIGN
+   ========================================== */
+
+@media (max-width: 768px) {
+
+    .card,
+    article {
+        display: block;
+        width: 100%;
+        margin: 15px 0;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    nav a {
+        padding: 8px;
+    }
+
+    iframe {
+        width: 100%;
+    }
+}
+
 

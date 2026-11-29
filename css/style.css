@@ -48,6 +48,19 @@ nav a:hover {
     color: white;
 }
 
+/* Project card layout */
+.card {
+    display: inline-block;
+    vertical-align: top;
+    width: 65%;
+    margin: 2%;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #dce3ea;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(34, 49, 63, 0.08);
+}
+
 body {
     background-color: #f4f6f9;
     color: #22313f;

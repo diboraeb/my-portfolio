@@ -172,3 +172,20 @@ section p::first-letter {
     background-color: #F5A623;
     color: #22313F;
 }
+
+a:link {
+    color: #1F5FA8;
+}
+
+a:visited {
+    color: #5B4B8A;
+}
+
+a:hover {
+    color: #F5A623;
+    text-decoration: underline;
+}
+
+a:active {
+    color: #22313F;
+}

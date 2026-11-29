@@ -235,3 +235,38 @@ article h2,
 article h3 {
     color: #1F5FA8;
 }
+
+#contact {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #DCE3EA;
+}
+
+#contact label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #22313F;
+}
+
+#contact input,
+#contact textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #B8C5D1;
+    border-radius: 6px;
+    font-family: inherit;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+    outline: 2px solid #1F5FA8;
+    border-color: #1F5FA8;
+}
+
+#contact textarea {
+    min-height: 130px;
+    resize: vertical;
+}

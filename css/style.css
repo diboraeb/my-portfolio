@@ -119,3 +119,27 @@ legend ~ label {
     font-weight: 600;
 }
 
+/* Select all email input fields */
+input[type="email"] {
+    border: 2px solid #1F5FA8;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+/* Select all text input fields */
+input[type="text"] {
+    border: 2px solid #22313F;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+/* Select all required fields */
+[required] {
+    background-color: #FFF9EB;
+}
+
+/* Select links that open in a new tab */
+a[target="_blank"] {
+    color: #1F5FA8;
+    font-weight: bold;
+}

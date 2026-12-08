@@ -38,6 +38,10 @@ header {
     padding: 3rem 1rem;
     text-align: center;
 }
+header img{
+    border: 3px solid white;
+    border-radius: 50%;
+}
 
 header h1 {
 color: white;
@@ -220,16 +224,19 @@ button:focus-visible,
     box-shadow: 0 4px 12px rgba(34, 49, 63, 0.08);
     transition: transform 0.3s ease,
                 box-shadow 0.3s ease;
+    box-sizing: border-box;
+    box-shadow:hsl(37, 91%, 55%)
 }
 .card img {
 opacity: 0.85;
 }
 .card:hover img {
 opacity: 1;
+box-shadow: 0 4px 12px rgba(44, 110, 171, 0.08);
 }
 .card:hover, article:hover {
     transform: translateY(-4px);
-    box-shadow: 0 8px 18px rgba(34, 49, 63, 0.15);
+    box-shadow: 0 8px 18px rgba(25, 28, 26, 0.15);
 }
 .card > p {
     color:#5a6b7d;
@@ -453,3 +460,9 @@ dialog::backdrop {
 background-color: rgba(11, 45, 85, 0.6); 
 }
 
+
+.screenshot {
+    float: left;
+    width: 45%;
+    margin: 0 1.5 rem 1rem 0;
+}

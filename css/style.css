@@ -3,12 +3,20 @@
    Portfolio stylesheet — Dibora Endris
    ========================================== */
 
-/* Palette
-   Primary: #1f5fa8
-   Dark: #22313f
-   Accent: #f5a623
-   Light: #f4f6f9
-*/
+:root {
+   --primary:#1f5fa8;
+   --primary-dark: #0b2d55;
+   --accent: hsl(37, 91%, 55%);
+   --text: #22313f;
+   --muted: #5a6b7d;
+   --bg: #f4f6f9;
+   --surface: white;
+   --border: #d5dde8;
+   --overlay: rgba(255, 255, 255, 0.88);
+   --glow:#fff3dc;
+   --space: 1rem;
+   --radius: 0.5rem;
+}
 
 /* ---------- Base ---------- */
 
@@ -58,21 +66,21 @@ nav a:hover {
 background-color: rgba(255, 255, 255, 0.15);
 }
 header .btn {
-background-color: hsl(37, 91%, 55%);
+background-color: var(--accent);
 color: #22313f;
 }
 
 
 body {
-    background-color: #f4f6f9;
-    color: #22313f;
+    background-color: var(--bg);
+    color: var(--text);
     font-family: 'Poppins', Arial, sans-serif;
     font-size: 1rem;
     line-height: 1.6;
 }
 
 h1 {
-    color: #1f5fa8;
+    color: var(--primary);
     font-size: 2.5rem;
     text-align: center;
     font-weight: 700;
@@ -80,7 +88,7 @@ h1 {
 }
 
 h2 {
-    color: rgb(31, 95, 168);
+    color: var(--primary);
     font-size: 1.8rem;
     text-transform: uppercase;
     letter-spacing: 2px;
@@ -88,7 +96,7 @@ h2 {
 }
 
 h3 {
-    color: hsl(212, 69%, 39%);
+    color: var(--primary);
     font-size: 1.2rem;
 }
 
@@ -114,7 +122,7 @@ mark {
 main {
     max-width: 1100px;
     margin: 0 auto;
-    padding: 20px;
+    padding: 0 var(--space);
 }
 section,
 aside {
@@ -125,7 +133,7 @@ aside {
     margin: 2rem 0;
 }
 aside {
-border-left: 6px solid hsl(37, 91%, 55%);
+border-left: 6px solid var(--accent);
 }
 
 /* Navigation */
@@ -141,19 +149,19 @@ nav a {
 }
 
 nav a:hover {
-    background-color: #1f5fa8;
+    background-color: var(--primary);
     color: white;
 }
 
 /*Links and Link states*/
 
 a {
-    color: #1f5fa8;
+    color: var(--primary);
     text-decoration: none;
 }
 
 a:link {
-    color: #1F5FA8;
+    color: VAR(--primary);
 }
 
 a:visited {
@@ -171,21 +179,21 @@ a:active {
 
 /* Select links that open in a new tab */
 a[target="_blank"] {
-    color: #1F5FA8;
+    color: VAR(--PRIMARY);
     font-weight: bold;
 }
 
 /*buttons*/
 button, .btn {
     display: inline-block;
-    background-color: #1f5fa8;
+    background-color: var(--primary);
     color: white;
     font-family: inherit;
     font-size: 1rem;
     font-weight: 600;
     padding: 12px 24px;
-    border: 2px solid #1f5fa8;
-    border-radius: 8px;
+    border: 2px solid var(--primary);
+    border-radius: var(--radius);
     cursor: pointer;
     transition: all 0.3s ease;
 }
@@ -216,16 +224,16 @@ button:focus-visible,
     display: inline-block;
     vertical-align: top;
     width: 65%;
-    background-color: white;
+    background-color: var(--surface);
     border: 1px solid #dce3ea;
-    border-radius: 10px;
+    border-radius: var(--radius);
     padding: 24px;
     margin: 2% 0;
     box-shadow: 0 4px 12px rgba(34, 49, 63, 0.08);
     transition: transform 0.3s ease,
                 box-shadow 0.3s ease;
     box-sizing: border-box;
-    box-shadow:hsl(37, 91%, 55%)
+    box-shadow:var(--accent)
 }
 .card img {
 opacity: 0.85;
@@ -239,10 +247,10 @@ box-shadow: 0 4px 12px rgba(44, 110, 171, 0.08);
     box-shadow: 0 8px 18px rgba(25, 28, 26, 0.15);
 }
 .card > p {
-    color:#5a6b7d;
+    color: var(--muted);
 }
 article h2, article h3 {
-    color: #1f5fa8;
+    color: var(--primary);
 }
 /*images and media*/
 .card img, .card video {
@@ -259,11 +267,11 @@ max-width: 100%;
 table {
 border-collapse: collapse; /* one line between cells, like cellspacing=&quot;0&quot; */
 margin: 1rem 0;
-background-color: white;
+background-color: var(--surface);
 }
 th,
 td {
-border: 1px solid #c5d0de;
+border: 1px solid var(--border);
 padding: 0.5rem 0.75rem; 
 }
 caption {
@@ -279,7 +287,7 @@ list-style-type: square;
 fieldset {
 margin: 0 0 1rem;
 padding: 1rem;
-border: 2px solid #d5dde8;
+border: 2px solid var(--border);
 }
 
 label {
@@ -300,10 +308,12 @@ padding: 0.6rem;
 font-family: inherit;
 border: 1px solid #b8c5d1;
 border-radius: 6px;
+background-color: var(--surface);
+color: var(--text);
 }
 /* Select all email input fields */
 input[type="email"] {
-    border: 2px solid #1F5FA8;
+    border: 2px solid VAR(--PRIMARY);
     padding: 10px;
     border-radius: 6px;
 }
@@ -324,13 +334,13 @@ input[type="text"] {
     background-color: white;
     padding: 1.5rem;
     border-radius: 10px;
-    border: 5px solid #1f5fa8;
+    border: 5px solid var(--primary);
 }
 
 /*contact section*/
 #contact {
-    background: linear-gradient(to right, #ffffff, #f4f6f9);
-    background-image: linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.88)), url(../images/contact-bg.jpg);
+    background: linear-gradient(to right, #ffffff, var(--bg));
+    background-image: linear-gradient(var(--overlay), var(--overlay)), url(../images/contact-bg.jpg);
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
@@ -354,8 +364,8 @@ input[type="text"] {
 
 #contact input:focus,
 #contact textarea:focus {
-    outline: 2px solid #1F5FA8;
-    border-color: #1F5FA8;
+    outline: 2px solid VAR(--PRIMARY);
+    border-color: var(--primary);
 }
 
 #contact textarea {
@@ -397,12 +407,12 @@ h2::before {
 #about p::first-letter {
     font-size: 1.1em;
     font-weight: bold;
-    color: #1f5fa8;
+    color: var(--primary);
 }
 
 #about {
     background-color: white;
-    border-left: 5px solid #1f5fa8;
+    border-left: 5px solid var(--primary);
     padding: 1.5rem;
     border-radius: 10px;
 }
@@ -418,7 +428,7 @@ h2::before {
 .tagline {
     text-align: center;
     font-size: 1.2rem;
-    color: #5a6b7d;
+    color: var(--muted);
     letter-spacing: 1px;
 }
 
@@ -450,7 +460,7 @@ h2::before {
     }
 }
 aside {
-background-image: radial-gradient(circle at top left, #fff3dc, white 70%);
+background-image: radial-gradient(circle at top left, var(--glow), var(--surface) 70%);
 }
 footer {
 background-color: #22313f;
@@ -489,7 +499,7 @@ overflow: auto;
 body > nav {
 position: sticky;
 top: 0;
-background-color: #0b2d55;
+background-color: var(--primary-dark);
 text-align: center;
 padding: 0.5rem;
 z-index: 100;
@@ -502,7 +512,7 @@ a.back-to-top {
 position: fixed;
 bottom: 1.5rem;
 right: 1.5rem;
-background-color: hsl(37, 91%, 55%);
+background-color: var(--accent);
 color: #22313f;
 padding: 0.5rem 1rem;
 font-weight: 600;
@@ -517,7 +527,7 @@ position: relative;
 position: absolute;
 top: 0.75rem;
 right: 0.75rem;
-background-color: hsl(37, 91%, 55%);
+background-color: var(--accent);
 color: #22313f;
 font-size: 0.75rem;
 padding: 0.2rem 0.6rem;
@@ -535,10 +545,11 @@ border-radius: 1rem;
     transform: translate(-50%, -50%);
     width: 90%;
     max-width: 420px;
-    background-color: white;
+    background-color: var(--surface);
     padding: 2rem;
-    border: 1px solid #d5dde8;
+    border: 1px solid var(--border);
     text-align: center;
+    border-radius: var(--radius);
 }
 
 header{
@@ -582,8 +593,9 @@ footer p{
 .contact-links p{
     margin: 0;
     padding: 0.4rem 0.8rem;
-    background-color: white;
-    border: 1px solid #d5dde8;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
 }
 .skill-level label{
     display: flex;

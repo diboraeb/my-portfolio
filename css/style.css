@@ -460,9 +460,24 @@ dialog::backdrop {
 background-color: rgba(11, 45, 85, 0.6); 
 }
 
-
+/*--- Float and Overflow---*/
 .screenshot {
-    float: left;
+    float: right;
     width: 45%;
-    margin: 0 1.5 rem 1rem 0;
+    margin: 0 0 1rem 1.5rem;
+}
+
+.card h3,
+.card details {
+clear: both; 
+}
+.card {
+overflow: auto; 
+}
+
+pre {
+background-color: #22313f;
+color: #e4e9f0;
+padding: 1rem;
+overflow: auto;
 }

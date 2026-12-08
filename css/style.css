@@ -481,3 +481,9 @@ color: #e4e9f0;
 padding: 1rem;
 overflow: auto;
 }
+#about audio {
+    float: right;
+    margin: 0 0 1rem 1.5rem;
+    width: 45%;
+}
+   

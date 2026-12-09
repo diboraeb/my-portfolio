@@ -761,7 +761,7 @@ nav a {
 @keyframes bounce { 
  0%  { transform: translateY(0); } 
  50% { transform: translateY(-8px); } 
- 100% { transform: translateY(0); } 
+ 100%{ transform: translateY(0); } 
 }
 .back-to-top {
  animation: bounce 1s ease-in-out infinite;
